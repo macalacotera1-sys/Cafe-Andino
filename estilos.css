@@ -87,7 +87,7 @@ textarea:focus-visible {
 }
 
 .portada-andina::before {
-  content: 10px;
+  content: " ";
   position: absolute;
   inset: 0;
   background: linear-gradient(90deg, rgba(28, 15, 9, 0.86) 0%, rgba(28, 15, 9, 0.58) 100%);
